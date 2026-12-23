@@ -24,12 +24,13 @@ Bolt includes the real uBlock Origin, unmodified. Click the shield button to see
 it off for a site, remove an element, or open its dashboard. Its filter lists update themselves; uBlock
 itself is updated with Bolt.
 
-- It uses roughly 100 MB of memory. To save that, untick **Use uBlock Origin** in the menu. Bolt then uses
-  a small list of its own that blocks common ad and tracking hosts, but not YouTube ads.
-- uBlock's "Disable pre-fetching" setting is on, as its authors intend. It stops Bolt loading links as you
-  press the mouse button. For faster clicks, untick it in the dashboard under Settings > Privacy.
-- For the first few seconds after Bolt starts, its own list also runs while uBlock gets ready, even on
-  sites where you turned uBlock off.
+- It uses roughly 100 MB of memory. To save that, untick **Block ads with uBlock Origin** in the menu.
+  Bolt then blocks no ads.
+- Bolt turns uBlock's "Disable pre-fetching" setting off, so links can start loading as you press the mouse
+  button. This can connect to a site slightly before you visit it. To put it back, tick it in the dashboard
+  under Settings > Privacy.
+- uBlock needs about a second to start. A page that opens with Bolt may reload once when it is ready. The
+  very first time you run Bolt, a page opened in the first few seconds can still show ads.
 - Private windows do not run uBlock. They use Chromium's strict tracking prevention.
 
 ## Updates
